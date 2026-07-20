@@ -2,11 +2,13 @@
 
 O levantamento de requisitos é uma etapa fundamental do desenvolvimento de software, responsável por identificar e documentar as necessidades, funcionalidades e restrições do sistema. Essas informações servem como base para o planejamento, modelagem, implementação e validação da aplicação, garantindo que o produto final atenda às expectativas dos usuários e aos objetivos do projeto.
 
-**
+***
 
 * *FR*: Os requisitos funcionais descrevem as funcionalidades e os serviços que o sistema deve oferecer aos seus usuários. Eles especificam o que o sistema deve fazer, definindo as operações, comportamentos e ações que devem ser implementados para atender às necessidades do negócio.
 
 * *RFN*: Os requisitos não funcionais definem as características de qualidade e as restrições que o sistema deve atender durante seu funcionamento. Eles especificam como o sistema deve operar, abrangendo aspectos como desempenho, segurança, usabilidade, disponibilidade, escalabilidade e organização do código.
+
+## Requisitos Funcionais
 
   | Código | Descrição |
   | :--- | ---: |
@@ -28,6 +30,8 @@ O levantamento de requisitos é uma etapa fundamental do desenvolvimento de soft
   | RF16 |	O sistema deve permitir que o administrador gerencie cadastros de locais e profissionais. |
   | RF17 |	O sistema deve permitir o cancelamento de uma reserva, respeitando regras de prazo. |
   | RF18 |	O sistema deve permitir a edição dos dados do evento antes da confirmação final. |
+
+## Requisitos Não Funcionais
 
   | Código | Descrição |
   | :--- | ---: |
