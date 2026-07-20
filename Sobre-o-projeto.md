@@ -7,15 +7,11 @@
 
 * Python, FastAPI, MySQL, HTML, CSS.
 
-***
-
 ## 🧍‍♀️🧍‍♂️ _Identificar os principais usuários (atores) do sistema_ 
 
 * Cliente;
 * Fornecedor;
 * Administrador.
-
-***
 
 ## ✏️ _Breve descrição do funcionamento do sistema_ 
 
