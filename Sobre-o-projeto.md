@@ -1,9 +1,9 @@
-##👥 _Integrantes_
+##👥_Integrantes_
 
 * Camila de Moraes Rocha;
 * Luan Alves Lisboa.
 
-🎮 ##_Tecnologias que serão utilizadas durante o semestre_ 
+## 🎮_Tecnologias que serão utilizadas durante o semestre_ 
 
 * Python, FastAPI, MySQL, HTML, CSS.
 
