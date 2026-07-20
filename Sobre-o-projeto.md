@@ -1,4 +1,4 @@
-👥 ##_Integrantes_
+##👥 _Integrantes_
 
 * Camila de Moraes Rocha;
 * Luan Alves Lisboa.
