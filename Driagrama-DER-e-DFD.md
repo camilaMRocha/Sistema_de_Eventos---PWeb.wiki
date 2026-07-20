@@ -5,6 +5,8 @@ O Diagrama _**Entidade-Relacionamento**_ **(DER)** é uma representação gráfi
 O Diagrama de _**Fluxo de Dados**_ **(DFD)** é uma representação gráfica que descreve como as informações circulam dentro de um sistema. Ele demonstra a origem dos dados, os processos que os transformam, os locais onde são armazenados e os destinos para os quais são enviados. Diferentemente do **DER**, que modela a estrutura dos dados, o **DFD** tem como foco o fluxo das informações e a interação entre usuários, processos e armazenamento de dados, permitindo compreender o funcionamento do sistema sob a perspectiva do processamento das informações.
 
 ## Modelo Lógico
+<img width="1663" height="886" alt="Captura de tela 2026-07-20 125807" src="https://github.com/user-attachments/assets/9cee87e3-5550-4122-b0f8-a004badd6175" />
+
 
 ***
 
