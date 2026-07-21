@@ -8,7 +8,7 @@
 
 ![alt](https://github.com/camilaMRocha/Sistema_de_Eventos---PWeb/blob/main/imagens%20prot%C3%B3tipos/Login%20(altera%C3%A7%C3%A3o%20de%20senha).png)
 
-![alt](https://github.com/camilaMRocha/Sistema_de_Eventos---PWeb/blob/main/imagens%20prot%C3%B3tipos/Alterar.png)
+![alt](https://github.com/camilaMRocha/Sistema_de_Eventos---PWeb/blob/main/imagens%20prot%C3%B3tipos/Cadastro.png)
 
 ![alt](https://github.com/camilaMRocha/Sistema_de_Eventos---PWeb/blob/main/imagens%20prot%C3%B3tipos/Alterar.png)
 
